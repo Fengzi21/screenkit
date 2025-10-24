@@ -1,0 +1,24 @@
+[project]
+name = "screenkit"
+version = "0.1.0"
+description = "A toolkit for screen utilities."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "loguru>=0.7.3",
+    "pynput>=1.8.1",
+    "rich>=14.2.0",
+    "ruff>=0.14.1",
+    "typer>=0.20.0",
+]
+
+[project.optional-dependencies]
+mac = [
+    "pyobjc-framework-quartz>=11.1",
+]
+
+[project.scripts]
+screenkit = "screenkit.cli:app"
+
+[tool.setuptools]
+packages = ["screenkit"]
